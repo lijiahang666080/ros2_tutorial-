@@ -1,0 +1,50 @@
+[0.868s] Invoking command in '/home/lijiahang/ros2_tutorial/ws01_plumbing/src/py01_topic': PYTHONPATH=/home/lijiahang/ros2_tutorial/ws01_plumbing/build/py01_topic/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/lijiahang/ros2_tutorial/ws01_plumbing/install/py01_topic/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/py01_topic build --build-base /home/lijiahang/ros2_tutorial/ws01_plumbing/build/py01_topic/build install --record /home/lijiahang/ros2_tutorial/ws01_plumbing/build/py01_topic/install.log --single-version-externally-managed install_data
+[1.145s] running egg_info
+[1.145s] creating ../../build/py01_topic/py01_topic.egg-info
+[1.146s] writing ../../build/py01_topic/py01_topic.egg-info/PKG-INFO
+[1.146s] writing dependency_links to ../../build/py01_topic/py01_topic.egg-info/dependency_links.txt
+[1.146s] writing entry points to ../../build/py01_topic/py01_topic.egg-info/entry_points.txt
+[1.146s] writing requirements to ../../build/py01_topic/py01_topic.egg-info/requires.txt
+[1.146s] writing top-level names to ../../build/py01_topic/py01_topic.egg-info/top_level.txt
+[1.146s] writing manifest file '../../build/py01_topic/py01_topic.egg-info/SOURCES.txt'
+[1.148s] reading manifest file '../../build/py01_topic/py01_topic.egg-info/SOURCES.txt'
+[1.149s] writing manifest file '../../build/py01_topic/py01_topic.egg-info/SOURCES.txt'
+[1.149s] running build
+[1.149s] running build_py
+[1.150s] creating /home/lijiahang/ros2_tutorial/ws01_plumbing/build/py01_topic/build
+[1.150s] creating /home/lijiahang/ros2_tutorial/ws01_plumbing/build/py01_topic/build/lib
+[1.150s] creating /home/lijiahang/ros2_tutorial/ws01_plumbing/build/py01_topic/build/lib/py01_topic
+[1.150s] copying py01_topic/__init__.py -> /home/lijiahang/ros2_tutorial/ws01_plumbing/build/py01_topic/build/lib/py01_topic
+[1.150s] copying py01_topic/demo01_tarker_str_py.py -> /home/lijiahang/ros2_tutorial/ws01_plumbing/build/py01_topic/build/lib/py01_topic
+[1.150s] copying py01_topic/demo02_listener_str_py.py -> /home/lijiahang/ros2_tutorial/ws01_plumbing/build/py01_topic/build/lib/py01_topic
+[1.150s] copying py01_topic/student_subscriber.py -> /home/lijiahang/ros2_tutorial/ws01_plumbing/build/py01_topic/build/lib/py01_topic
+[1.150s] copying py01_topic/student_publisher.py -> /home/lijiahang/ros2_tutorial/ws01_plumbing/build/py01_topic/build/lib/py01_topic
+[1.150s] running install
+[1.151s] running install_lib
+[1.152s] creating /home/lijiahang/ros2_tutorial/ws01_plumbing/install/py01_topic/lib/python3.10/site-packages/py01_topic
+[1.152s] copying /home/lijiahang/ros2_tutorial/ws01_plumbing/build/py01_topic/build/lib/py01_topic/__init__.py -> /home/lijiahang/ros2_tutorial/ws01_plumbing/install/py01_topic/lib/python3.10/site-packages/py01_topic
+[1.152s] copying /home/lijiahang/ros2_tutorial/ws01_plumbing/build/py01_topic/build/lib/py01_topic/demo01_tarker_str_py.py -> /home/lijiahang/ros2_tutorial/ws01_plumbing/install/py01_topic/lib/python3.10/site-packages/py01_topic
+[1.152s] copying /home/lijiahang/ros2_tutorial/ws01_plumbing/build/py01_topic/build/lib/py01_topic/demo02_listener_str_py.py -> /home/lijiahang/ros2_tutorial/ws01_plumbing/install/py01_topic/lib/python3.10/site-packages/py01_topic
+[1.152s] copying /home/lijiahang/ros2_tutorial/ws01_plumbing/build/py01_topic/build/lib/py01_topic/student_subscriber.py -> /home/lijiahang/ros2_tutorial/ws01_plumbing/install/py01_topic/lib/python3.10/site-packages/py01_topic
+[1.152s] copying /home/lijiahang/ros2_tutorial/ws01_plumbing/build/py01_topic/build/lib/py01_topic/student_publisher.py -> /home/lijiahang/ros2_tutorial/ws01_plumbing/install/py01_topic/lib/python3.10/site-packages/py01_topic
+[1.153s] byte-compiling /home/lijiahang/ros2_tutorial/ws01_plumbing/install/py01_topic/lib/python3.10/site-packages/py01_topic/__init__.py to __init__.cpython-310.pyc
+[1.153s] byte-compiling /home/lijiahang/ros2_tutorial/ws01_plumbing/install/py01_topic/lib/python3.10/site-packages/py01_topic/demo01_tarker_str_py.py to demo01_tarker_str_py.cpython-310.pyc
+[1.154s] byte-compiling /home/lijiahang/ros2_tutorial/ws01_plumbing/install/py01_topic/lib/python3.10/site-packages/py01_topic/demo02_listener_str_py.py to demo02_listener_str_py.cpython-310.pyc
+[1.154s] byte-compiling /home/lijiahang/ros2_tutorial/ws01_plumbing/install/py01_topic/lib/python3.10/site-packages/py01_topic/student_subscriber.py to student_subscriber.cpython-310.pyc
+[1.155s] byte-compiling /home/lijiahang/ros2_tutorial/ws01_plumbing/install/py01_topic/lib/python3.10/site-packages/py01_topic/student_publisher.py to student_publisher.cpython-310.pyc
+[1.155s] running install_data
+[1.155s] creating /home/lijiahang/ros2_tutorial/ws01_plumbing/install/py01_topic/share/ament_index
+[1.156s] creating /home/lijiahang/ros2_tutorial/ws01_plumbing/install/py01_topic/share/ament_index/resource_index
+[1.156s] creating /home/lijiahang/ros2_tutorial/ws01_plumbing/install/py01_topic/share/ament_index/resource_index/packages
+[1.156s] copying resource/py01_topic -> /home/lijiahang/ros2_tutorial/ws01_plumbing/install/py01_topic/share/ament_index/resource_index/packages
+[1.156s] copying package.xml -> /home/lijiahang/ros2_tutorial/ws01_plumbing/install/py01_topic/share/py01_topic
+[1.156s] creating /home/lijiahang/ros2_tutorial/ws01_plumbing/install/py01_topic/share/py01_topic/launch
+[1.156s] running install_egg_info
+[1.158s] Copying ../../build/py01_topic/py01_topic.egg-info to /home/lijiahang/ros2_tutorial/ws01_plumbing/install/py01_topic/lib/python3.10/site-packages/py01_topic-0.0.0-py3.10.egg-info
+[1.159s] running install_scripts
+[1.190s] Installing demo01_tarker_str_py script to /home/lijiahang/ros2_tutorial/ws01_plumbing/install/py01_topic/lib/py01_topic
+[1.190s] Installing demo02_listener_str_py script to /home/lijiahang/ros2_tutorial/ws01_plumbing/install/py01_topic/lib/py01_topic
+[1.190s] Installing student_publisher script to /home/lijiahang/ros2_tutorial/ws01_plumbing/install/py01_topic/lib/py01_topic
+[1.191s] Installing student_subscriber script to /home/lijiahang/ros2_tutorial/ws01_plumbing/install/py01_topic/lib/py01_topic
+[1.191s] writing list of installed files to '/home/lijiahang/ros2_tutorial/ws01_plumbing/build/py01_topic/install.log'
+[1.222s] Invoked command in '/home/lijiahang/ros2_tutorial/ws01_plumbing/src/py01_topic' returned '0': PYTHONPATH=/home/lijiahang/ros2_tutorial/ws01_plumbing/build/py01_topic/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/lijiahang/ros2_tutorial/ws01_plumbing/install/py01_topic/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/py01_topic build --build-base /home/lijiahang/ros2_tutorial/ws01_plumbing/build/py01_topic/build install --record /home/lijiahang/ros2_tutorial/ws01_plumbing/build/py01_topic/install.log --single-version-externally-managed install_data

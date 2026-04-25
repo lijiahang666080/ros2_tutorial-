@@ -1,0 +1,3 @@
+[console_scripts]
+hello_py = pkg04_helloworld_py.hello_py:main
+

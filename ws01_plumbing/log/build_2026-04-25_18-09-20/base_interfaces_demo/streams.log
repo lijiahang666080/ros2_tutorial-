@@ -1,0 +1,60 @@
+[0.013s] Invoking command in '/home/lijiahang/ros2_tutorial/ws01_plumbing/build/base_interfaces_demo': /usr/bin/cmake /home/lijiahang/ros2_tutorial/ws01_plumbing/src/base_interfaces_demo -DCMAKE_INSTALL_PREFIX=/home/lijiahang/ros2_tutorial/ws01_plumbing/install/base_interfaces_demo
+[0.094s] -- The C compiler identification is GNU 11.4.0
+[0.180s] -- The CXX compiler identification is GNU 11.4.0
+[0.191s] -- Detecting C compiler ABI info
+[0.288s] -- Detecting C compiler ABI info - done
+[0.298s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.298s] -- Detecting C compile features
+[0.299s] -- Detecting C compile features - done
+[0.303s] -- Detecting CXX compiler ABI info
+[0.415s] -- Detecting CXX compiler ABI info - done
+[0.427s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.427s] -- Detecting CXX compile features
+[0.428s] -- Detecting CXX compile features - done
+[0.431s] -- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.742s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.892s] -- Found rosidl_default_generators: 1.2.1 (/opt/ros/humble/share/rosidl_default_generators/cmake)
+[0.896s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.904s] -- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.960s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.333s] Error parsing '/home/lijiahang/ros2_tutorial/ws01_plumbing/src/base_interfaces_demo/package.xml':
+[1.448s] Traceback (most recent call last):
+[1.448s]   File "/usr/lib/python3/dist-packages/catkin_pkg/package.py", line 610, in parse_package_string
+[1.451s]     root = dom.parseString(data)
+[1.451s]   File "/usr/lib/python3.10/xml/dom/minidom.py", line 1995, in parseString
+[1.452s]     return expatbuilder.parseString(string)
+[1.452s]   File "/usr/lib/python3.10/xml/dom/expatbuilder.py", line 925, in parseString
+[1.453s]     return builder.parseString(string)
+[1.453s]   File "/usr/lib/python3.10/xml/dom/expatbuilder.py", line 223, in parseString
+[1.453s]     parser.Parse(string, True)
+[1.453s] xml.parsers.expat.ExpatError: not well-formed (invalid token): line 11, column 1
+[1.454s] 
+[1.454s] During handling of the above exception, another exception occurred:
+[1.454s] 
+[1.454s] Traceback (most recent call last):
+[1.454s]   File "/opt/ros/humble/share/ament_cmake_core/cmake/core/package_xml_2_cmake.py", line 150, in <module>
+[1.454s]     main()
+[1.454s]   File "/opt/ros/humble/share/ament_cmake_core/cmake/core/package_xml_2_cmake.py", line 53, in main
+[1.454s]     raise e
+[1.454s]   File "/opt/ros/humble/share/ament_cmake_core/cmake/core/package_xml_2_cmake.py", line 49, in main
+[1.454s]     package = parse_package_string(
+[1.455s]   File "/usr/lib/python3/dist-packages/catkin_pkg/package.py", line 612, in parse_package_string
+[1.455s]     raise InvalidPackage('The manifest contains invalid XML:\n%s' % ex, filename)
+[1.455s] catkin_pkg.package.InvalidPackage: Error(s) in package '/home/lijiahang/ros2_tutorial/ws01_plumbing/src/base_interfaces_demo/package.xml':
+[1.455s] The manifest contains invalid XML:
+[1.455s] not well-formed (invalid token): line 11, column 1
+[1.479s] [31mCMake Error at /opt/ros/humble/share/ament_cmake_core/cmake/core/ament_package_xml.cmake:95 (message):
+[1.479s]   execute_process(/usr/bin/python3
+[1.480s]   /opt/ros/humble/share/ament_cmake_core/cmake/core/package_xml_2_cmake.py
+[1.480s]   /home/lijiahang/ros2_tutorial/ws01_plumbing/src/base_interfaces_demo/package.xml
+[1.480s]   /home/lijiahang/ros2_tutorial/ws01_plumbing/build/base_interfaces_demo/ament_cmake_core/package.cmake)
+[1.480s]   returned error code 1
+[1.480s] Call Stack (most recent call first):
+[1.480s]   /opt/ros/humble/share/ament_cmake_core/cmake/core/ament_package_xml.cmake:49 (_ament_package_xml)
+[1.480s]   /opt/ros/humble/share/rosidl_cmake/cmake/rosidl_generate_interfaces.cmake:226 (ament_package_xml)
+[1.480s]   CMakeLists.txt:15 (rosidl_generate_interfaces)
+[1.480s] 
+[1.480s] [0m
+[1.480s] -- Configuring incomplete, errors occurred!
+[1.481s] See also "/home/lijiahang/ros2_tutorial/ws01_plumbing/build/base_interfaces_demo/CMakeFiles/CMakeOutput.log".
+[1.490s] Invoked command in '/home/lijiahang/ros2_tutorial/ws01_plumbing/build/base_interfaces_demo' returned '1': /usr/bin/cmake /home/lijiahang/ros2_tutorial/ws01_plumbing/src/base_interfaces_demo -DCMAKE_INSTALL_PREFIX=/home/lijiahang/ros2_tutorial/ws01_plumbing/install/base_interfaces_demo
